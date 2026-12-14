@@ -5,3 +5,4 @@
 - [Fleet vision](fleet-vision.md) — why hc/herdr: I run a persona crew from /home/claude; skogfleet shows live state; Codecraft mod is the reference
 - [Event store](event-store.md) — skogai-core jsonl per git root, row shape, subagent fields
 - [hc facts](hc-facts.md) — run grammar, JSON shapes, templates, why agents start in ~/Work
+- [Environment overview](environment-overview.md) — machine, both claude homes, services, repo ownership, and what to settle in the move (2026-12-14)
