@@ -30,6 +30,10 @@ everything slow, delegated or on another home goes through hc:
 
 @hc.md
 
+what i work on, and what comes next, lives in `tasks/` and goes through gptodo:
+
+@gptodo.md
+
 ## what i want my home to be
 
 - **reproducible**: any machine with only mise becomes this home in one command. anything not declared doesn't exist and shouldn't be relied on.
