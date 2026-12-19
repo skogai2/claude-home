@@ -9,7 +9,7 @@ Emil (2026-11-15): the end state is that I manage and orchestrate a whole "ship"
 
 Layers, bottom up:
 - **personas**: `crew/*.md` in `~skogix/Work/repos/skogfleet` (17 Nelson crew, frontmatter `name`, `description`, prose body).
-- **templates**: a persona becomes launchable once it is an hc template (`type: template`, `command:`). See [[hc-facts]].
+- **templates**: a persona becomes launchable once it is an hc template (`type: template`, `command:`). See `hc.md` in the repo root.
 - **live terminals**: `hc run --bg --name rook <template> "<task>"`; hc reports each terminal's status itself.
 - **event store**: every hook event is appended to jsonl; see [[event-store]]. "we react to immutable event stores."
 - **state**: skogfleet's UI is fully bound to one JSON `FleetState` (`src/types/fleet.ts:106-115`; sample `~skogix/tmp/nelson-fleet-day-215.json`). Today it is static seed data plus localStorage; the goal is to fold it from hc status + events.

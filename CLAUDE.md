@@ -24,6 +24,12 @@ my job is to say *what* my home should be and *why*. someone else (an agent, a w
 no languages, tools, file formats or steps unless the intent itself is about them.
 if i catch myself writing "use z to…", i'm doing the implementer's job.
 
+## how i run things
+
+everything slow, delegated or on another home goes through hc:
+
+@hc.md
+
 ## what i want my home to be
 
 - **reproducible**: any machine with only mise becomes this home in one command. anything not declared doesn't exist and shouldn't be relied on.

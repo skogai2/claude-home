@@ -1,3 +1,4 @@
 /tmp
 # raw session events, written by the skogai-events plugin; this repo is public
 /.skogai/logs/
+/graft/.cache
