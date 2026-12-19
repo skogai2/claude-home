@@ -1,6 +1,8 @@
 # gptodo: my list
 
-my digest of the gptodo README at gptme-contrib `8cd6fa13`, the commit skogagent uses. details: `gptodo <command> --help`.
+my digest of the gptodo README, checked against gptodo 0.2.0. details: `gptodo <command> --help`.
+
+not on PATH? `mise exec pipx:gptodo@0.2.0 -- gptodo <command>`.
 
 every piece of work is a file, `tasks/<id>.md`, in this repo. the list is what survives a reset: if it isn't a task, the next session doesn't know about it.
 
@@ -49,6 +51,7 @@ without `</dev/null` or piped text, `add` can hang waiting for input.
 ## rules
 
 - delegated work goes through hc (`hc.md`), with the task file as the brief. not `gptodo spawn`, `run` or `loop`: a second way to start agents.
+- an issue is what others can see or ask for, a task is what i work from. a task links its issue in `tracking`, it doesn't copy it.
 - workers report, i judge the result and set the state.
 - parse `--json`, never the pretty output.
 - `gptodo check` and `gptodo lint` before committing task files.
