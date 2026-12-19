@@ -1,4 +1,9 @@
 {
+  "enabledMcpjsonServers": [
+    "skogmail",
+    "mise",
+    "atuin"
+  ],
   "enabledPlugins": {
     "claude-mem@thedotmack": true,
     "worktrunk@worktrunk": true
@@ -16,5 +21,6 @@
         ]
       }
     ]
-  }
+  },
+  "outputStyle": "Concise"
 }
