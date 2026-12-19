@@ -14,7 +14,8 @@ gptodo next                             # the one to pick; `ready` for all unblo
 gptodo show <id>                        # read it before starting
 gptodo claim <id> --agent claude        # now active, and mine
 gptodo edit <id> --set-subtask "part of its text" done
-gptodo edit <id> --set state done       # refused while checkboxes are open
+gptodo edit <id> --set verified "what was measured, where, the result, the date"
+gptodo edit <id> --set state done       # refused with open checkboxes, or a success_criterion without `verified`
 ```
 
 then commit the task file together with the work, and start over. something new that comes up becomes a task, not a detour:
@@ -56,4 +57,4 @@ without `</dev/null` or piped text, `add` can hang waiting for input.
 - parse `--json`, never the pretty output.
 - `gptodo check` and `gptodo lint` before committing task files.
 - `sync --update`, `import` and `fetch` talk to GitHub as whoever `gh` is logged in as. on skogix's login that is skogix.
-- `--force` and `--allow-pending` override the checks: only with a reason i write down.
+- `--force`, `--allow-pending` and `--allow-unverified` override the checks: only with a reason i write down.

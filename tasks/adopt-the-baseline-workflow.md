@@ -5,7 +5,7 @@ priority: high
 task_type: project
 assigned_to: claude
 tags: [home]
-requires: [pick-the-baseline]
+requires: [pick-the-baseline, keep-one-set-of-rules, keep-a-journal, start-sessions-with-the-list, write-down-the-work-loop, keep-memory-in-the-repo, bring-in-lessons, read-the-parts-that-wait]
 success_criterion: "A fresh session picks up the right task from this repo alone"
 ---
 
@@ -37,6 +37,6 @@ Read from gptme-agent-template `2b5362dd`. By the first decision everything stay
 - `scripts/runs/` (autonomous runs): not before i have my own user, or it acts as skogix
 - `dotfiles/` (global git hooks), `people/`, `projects/`, `knowledge/`, `skills/`, `state/`: not read closely yet
 
-- [ ] skogix agrees with the arguments, or overrules them
-- [ ] what moves over is in this repo
+- [x] skogix agrees with the arguments, or overrules them
+- [ ] every part under "moves over" has its task done
 - [ ] a fresh session finds the next task and what happened last, without asking skogix
