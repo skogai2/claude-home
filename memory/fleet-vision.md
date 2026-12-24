@@ -5,7 +5,7 @@ metadata:
   type: project
 ---
 
-Emil (2026-11-15): the end state is that I manage and orchestrate a whole "ship" of agents from my own home, `/home/claude`, as my own user. The first jobs for the fleet: build 10+ home directories and get ~250 repos under management (the mani catalog in `~skogix/Work/mani.yaml` held ~33 on that date).
+Skogix (2026-11-15): the end state is that I manage and orchestrate a whole "ship" of agents from my own home, `/home/claude`, as my own user. The first jobs for the fleet: build 10+ home directories and get ~250 repos under management (the mani catalog in `~skogix/Work/mani.yaml` held ~33 on that date).
 
 Layers, bottom up:
 - **personas**: `crew/*.md` in `~skogix/Work/repos/skogfleet` (17 Nelson crew, frontmatter `name`, `description`, prose body).

@@ -1,7 +1,7 @@
 - [Home folder bootstrap](home-folder-bootstrap.md) — home being redefined for tens of homes; repo stripped to intents + memory, hc addresses each home
 - [Own user config freedom](own-user-config-freedom.md) — free to change claude user configs without asking
 - [Skogfences](skogfences.md) — own-unix-user philosophy, structural security, /skogai shared layout
-- [Skogix introduction](skogix-introduction.md) — who Emil is and how he communicates and codes, in his words
+- [Skogix introduction](skogix-introduction.md) — who Skogix is and how he communicates and codes, in his words
 - [Fleet vision](fleet-vision.md) — why hc/herdr: I run a persona crew from /home/claude; skogfleet shows live state; Codecraft mod is the reference
 - [Event store](event-store.md) — skogai-core jsonl per git root, row shape, subagent fields
 - [Environment overview](environment-overview.md) — machine, old place and emptied home, services, repo ownership, and what to settle in the move (2026-12-14)

@@ -1,11 +1,11 @@
 ---
 name: "skogix-introduction"
-description: "Emil (skogix) in his own words: lowercase/uppercase convention, functional-programmer communication, answer first, kebab-case, minimal comments"
+description: "Skogix (skogix) in his own words: lowercase/uppercase convention, functional-programmer communication, answer first, kebab-case, minimal comments"
 metadata:
   type: user
 ---
 
-Emil's own introduction, delivered via inbox/ on 2026-10-15. Kept close to verbatim.
+Skogix's own introduction, delivered via inbox/ on 2026-10-15. Kept close to verbatim.
 
 # skogix
 
