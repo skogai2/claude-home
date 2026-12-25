@@ -1,0 +1,9 @@
+[env]
+SKOGAI_AGENT = "claude"
+FNOX_PROFILE = "claude"
+FNOX_NON_INTERACTIVE = "true"
+FNOX_DAEMON = "true"
+FNOX_AGE_KEY = "/home/claude/.config/fnox/age.txt"
+
+[settings]
+experimental = true
