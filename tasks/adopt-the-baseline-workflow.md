@@ -5,7 +5,7 @@ priority: high
 task_type: project
 assigned_to: claude
 tags: [home]
-requires: [pick-the-baseline, keep-one-set-of-rules, keep-a-journal, start-sessions-with-the-list, write-down-the-work-loop, keep-memory-in-the-repo, bring-in-lessons, read-the-parts-that-wait]
+requires: [keep-one-set-of-rules, keep-a-journal, start-sessions-with-the-list, write-down-the-work-loop, keep-memory-in-the-repo, bring-in-lessons, read-the-parts-that-wait]
 success_criterion: "A fresh session picks up the right task from this repo alone"
 ---
 
