@@ -5,7 +5,7 @@ priority: high
 task_type: project
 assigned_to: claude
 tags: [home]
-requires: [reach-home-claude-through-hc, get-my-own-identity, adopt-the-baseline-workflow]
+requires: [get-my-own-identity, adopt-the-baseline-workflow]
 success_criterion: "A session started in /home/claude runs as claude and finds its next task"
 ---
 
