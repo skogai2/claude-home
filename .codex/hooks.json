@@ -6,7 +6,7 @@
         "hooks": [
           {
             "type": "command",
-            "command": "'/home/skogix/claude/.codex/hooks/whereami.sh'",
+            "command": "\"$(git rev-parse --show-toplevel)/.claude/hooks/whereami.sh\"",
             "timeout": 10
           }
         ]

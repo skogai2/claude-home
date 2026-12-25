@@ -4,8 +4,6 @@
       "type": "stdio",
       "command": "mise",
       "args": [
-        "--cd",
-        "/home/skogix/.config/skogai",
         "mcp"
       ],
       "env": {}

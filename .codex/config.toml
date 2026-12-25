@@ -4,11 +4,4 @@ args = ["mcp"]
 
 [mcp_servers.mise]
 command = "mise"
-args = [
-    "--cd",
-    "/home/skogix/.config/skogai",
-    "mcp",
-]
-
-[mcp_servers.skogmail]
-command = "/home/skogix/.local/src/cloudflare/workers/aliasflare/bin/aliasflare-mcp.js"
+args = ["mcp"]
