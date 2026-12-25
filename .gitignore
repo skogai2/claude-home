@@ -1,8 +1,5 @@
 /tmp
-# raw session events, written by the skogai-events plugin; this repo is public
 /.skogai/logs/
-/graft/.cache
-
-# graft's local graph cache — regenerable, not committed (run `graft build`).
-/graft/
+/.skogai/state/
+/.skogai/tmp/
 /.secrets

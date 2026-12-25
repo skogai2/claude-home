@@ -1,0 +1,12 @@
+{
+  "graftReads": 0,
+  "sourceReads": 0,
+  "savedTokens": 0,
+  "injectedPointers": [],
+  "nudges": 0,
+  "promptAsks": 8,
+  "lastBillingUuid": "d469ff8a-8796-4f5b-a9e1-09d648bffed3",
+  "inputCostMicros": 2732365,
+  "inputTokensBilled": 3470517,
+  "summarized": true
+}
