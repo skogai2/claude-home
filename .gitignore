@@ -3,3 +3,4 @@
 /.skogai/state/
 /.skogai/tmp/
 /.secrets
+/graft/
