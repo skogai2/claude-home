@@ -16,11 +16,11 @@ if git rev-parse --git-dir >/dev/null 2>&1; then
   echo "author: $(git config user.name) <$(git config user.email)>"
 fi
 
-[ -d needs ] && echo "needs defined: $(ls needs | sed 's/\.md$//' | tr '\n' ' ')"
+n=/skogai/.skogai/knowledge/needs; [ -d $n ] && echo "needs defined: $(ls $n | sed 's/\.md$//' | tr '\n' ' ')"
 
 echo "session: $(env | grep -E '^(CLAUDE_CODE_SESSION_ID|CLAUDE_EFFORT|CLAUDE_CODE_ENTRYPOINT|AI_AGENT)=' | tr '\n' ' ')"
 
-# identity drift (needs/identity.md)
+# identity drift (/skogai/.skogai/knowledge/needs/identity.md)
 [ "$me" != "claude" ] && echo "WARN identity: running as '$me', not claude"
 case "$(git config user.email 2>/dev/null)" in *skogsund*) echo "WARN identity: git author is skogix's";; esac
 exit 0

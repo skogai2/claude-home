@@ -1,5 +1,2 @@
-- [Home folder bootstrap](home-folder-bootstrap.md) — a home is one user on one host; mise adopts this repo as ~/.config/mise; identity decided
 - [Own user config freedom](own-user-config-freedom.md) — free to change claude user configs without asking
-- [Skogfences](skogfences.md) — own-unix-user philosophy, structural security, secrets through sockets
-- [Skogix introduction](skogix-introduction.md) — who skogix is and how they communicate and code, in their words
 - [Fleet vision](fleet-vision.md) — why hc: I run a persona crew from /home/claude; build the pilot on my home first

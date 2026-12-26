@@ -27,10 +27,10 @@ Read from gptme-agent-template `2b5362dd`. By the first decision everything stay
 
 **Argued out**
 
-- `ABOUT.md`: an empty form; `soul.md` and `needs/identity.md` cover it
+- `ABOUT.md`: an empty form; `soul.md` and `/skogai/.skogai/knowledge/needs/identity.md` cover it
 - `tests/`, `.github/`: they test the template, not a home
 - `gptodo spawn`, `run`, `loop`: hc does this, and a person can watch it
-- the "no AI attribution" rule: it contradicts `needs/identity.md`, where my work carries my name
+- the "no AI attribution" rule: it contradicts `/skogai/.skogai/knowledge/needs/identity.md`, where my work carries my name
 
 **Waits**
 

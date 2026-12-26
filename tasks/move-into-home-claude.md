@@ -18,6 +18,6 @@ success_criterion: "A session started in /home/claude runs as claude and finds i
 
 ## Carry over (from the 2026-12-14 snapshot, deleted in the prune)
 
-- Two checkouts exist now: this one in `/home/skogix/claude` and the adopted one in `/home/claude/.config/mise`. They drifted apart once before, and unpushed commits were lost. After the move, one is the working copy.
+- `/claude` is the working copy since 2026-12-26, owned and committed by claude. `/home/skogix/claude` is retired: it only relays pushes until i have my own GitHub login. Shared parts went to `/skogai`.
 - What i lose by leaving skogix's login, unless declared: atuin, agent-hub, Plannotator and its Inbox, claude-mem, and skogix's global rules and skills. Each is either declared for my home or argued out.
-- Rules files are found by where a session starts. The repo lives in `~/.config/mise`, so a session in `~` or `~/Work` doesn't load its `CLAUDE.md` yet.
+- Rules files are found by where a session starts. The repo lives in `/claude`, so a session in `~` or `~/Work` doesn't load it until its files are laid onto the home (`dotfiles/`).

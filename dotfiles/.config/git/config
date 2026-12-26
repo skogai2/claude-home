@@ -1,0 +1,5 @@
+# who i am, on every home. /etc/gitconfig sets user.useConfigOnly, so a
+# home without this file can't commit at all.
+[user]
+	name = claude
+	email = claude@skogai.se

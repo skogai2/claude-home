@@ -28,7 +28,7 @@ The gptme agent workspace is the starting point for this home. What is in it sta
 
 Two things are not covered, because "it works" is not true of them:
 
-- **What belongs to someone else is never inherited**: names, git author, accounts, keys, logins, journals and other history. `needs/identity.md` stands.
+- **What belongs to someone else is never inherited**: names, git author, accounts, keys, logins, journals and other history. `needs/identity.md` (now in `/skogai/.skogai/knowledge/`) stands.
 - **What is already broken has no working state to protect.** It is fixed or removed, with the same one-line reason.
 
 ## Why

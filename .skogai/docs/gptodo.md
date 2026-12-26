@@ -51,7 +51,7 @@ without `</dev/null` or piped text, `add` can hang waiting for input.
 
 ## rules
 
-- delegated work goes through hc (`hc.md`), with the task file as the brief. not `gptodo spawn`, `run` or `loop`: a second way to start agents.
+- delegated work goes through hc (`.skogai/docs/hc.md`), with the task file as the brief. not `gptodo spawn`, `run` or `loop`: a second way to start agents.
 - an issue is what others can see or ask for, a task is what i work from. a task links its issue in `tracking`, it doesn't copy it.
 - workers report, i judge the result and set the state.
 - parse `--json`, never the pretty output.
